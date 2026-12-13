@@ -1,0 +1,35 @@
+[
+  {
+    "id": "SIT26-5517",
+    "name": "Kartik",
+    "gender": "Male",
+    "role": "AI Engineer",
+    "goal": "Talent नहीं, रोज़ की Consistency जीतती है।",
+    "batch": "2026-27",
+    "joined": "13 Dec 2026",
+    "created_at": "2026-12-13T06:17:42.100Z",
+    "saved_at": "2026-12-13 11:47:42"
+  },
+  {
+    "id": "SIT26-5335",
+    "name": "Mansi",
+    "gender": "Female",
+    "role": "UI/UX & Graphic Designer",
+    "goal": "Talent नहीं, रोज़ की Consistency जीतती है।",
+    "batch": "2026-27",
+    "joined": "13 Dec 2026",
+    "created_at": "2026-12-13T06:01:57.868Z",
+    "saved_at": "2026-12-13 11:31:57"
+  },
+  {
+    "id": "SIT26-1451",
+    "name": "Rahul",
+    "gender": "Male",
+    "role": "Web Developer",
+    "goal": "मैं सीखूँगा, मैं बनाऊँगा, मैं सिखाऊँगा।",
+    "batch": "2026-27",
+    "joined": "13 Dec 2026",
+    "created_at": "2026-12-13T06:00:48.504Z",
+    "saved_at": "2026-12-13 11:30:48"
+  }
+]
