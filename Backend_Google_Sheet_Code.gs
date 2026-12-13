@@ -15,7 +15,8 @@
 // =========================================================================
 
 function doPost(e) {
-  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  var ss = SpreadsheetApp.openById("16n8i1DfPVr92RmxAmyFWnmDqczn0cCNGwxZYbK8y3wo");
+var sheet = ss.getSheets()[0];
   if (sheet.getLastRow() === 0) {
     sheet.appendRow([
       "Saved Time", "Member ID", "Student Name", "Gender",
